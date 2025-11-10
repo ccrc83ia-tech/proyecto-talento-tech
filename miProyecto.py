@@ -2,6 +2,7 @@ import pandas as pd
 import numpy as np
 
 
+url="C:\proyectoFinal\proyecto-talento-tech\TikTok_songs_2022.csv"
 
 def analisisEstadistico(df):
     
@@ -11,9 +12,7 @@ def analisisEstadistico(df):
 '''
 Extrae un data frame
 '''
-def extraerDF():
-
-    url="C:\proyectoFinal\proyecto-talento-tech\TikTok_songs_2022.csv"
+def extraerDF(url):    
     
     df=pd.read_csv(url)
     
